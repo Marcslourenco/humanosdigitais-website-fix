@@ -23,7 +23,4 @@ jobs:
         run: npm install -g vercel@latest
 
       - name: Deploy to Vercel Production
-        run: |
-          npx vercel deploy --prod --yes \
-            --token=${{ secrets.VERCEL_TOKEN }} \
-            --project=${{ secrets.VERCEL_PROJECT_ID }}
+        run: npx vercel deploy --prod --yes --token="${{ secrets.VERCEL_TOKEN }}" --project="${{ secrets.VERCEL_PROJECT_ID }}"
